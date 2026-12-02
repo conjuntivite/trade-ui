@@ -1,4 +1,5 @@
 # NodeBeat — logos (Trade UI · família Ghost Cat)
-Monitor das MikroTiks dos condomínios (painel no estilo monitor cardíaco). Cor do produto: **pink `#FF4FA3`**, que lembra coração sem repetir o vermelho do WCOEN nem o magenta da paleta.
-Mesmo gato da família; o que identifica o produto é um traçado de batimento (ECG) que atravessa o corpo de um nó de rede (quadrado) a outro, com um coração no pico. Dentro do corpo a linha é sempre pink; fora dele segue a cor de destaque do fundo (pink no símbolo e no ícone escuro, ink no ícone claro, onde o fundo já é pink).
-Arquivos: símbolo (claro e reverso) e ícone claro/escuro (app e favicon). Ainda não tem logo horizontal: no painel, o nome vai em texto ao lado do ícone.
+Monitor das MikroTiks dos condomínios (painel no estilo monitor cardíaco). Cor do produto: **Grafite & Aço**. O olho, o coração e o batimento são aço `#B0B7C3` sobre o gato grafite `#141414` ou gelo `#F5F5F5`. Num painel de alertas, a marca sem cor deixa verde, vermelho e âmbar como as únicas cores da tela, e o aço não repete a cor de nenhum outro produto da família.
+Mesmo gato da família; o que identifica o produto é um traçado de batimento (ECG) que atravessa o corpo de um nó de rede (quadrado) a outro, com um coração no pico. Dentro do corpo a linha é sempre aço; fora dele segue a cor do corpo no símbolo e o aço no ícone claro.
+Arquivos: símbolo (claro e reverso) e ícone claro (azulejo grafite, gato gelo) e escuro (azulejo gelo, gato grafite), para app e favicon. Ainda não tem logo horizontal: no painel, o nome vai em texto ao lado do ícone.
+No app, o usuário pode trocar a cor de destaque da interface (Ciano, Índigo ou Violeta); o logo continua em Grafite & Aço.
